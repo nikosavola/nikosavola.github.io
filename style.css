@@ -111,6 +111,13 @@ p {
   grid-template-columns: max-content 1fr;
   min-width: 0;
 }
+#scientific-computing {
+  margin-top: 22px;
+}
+#scientific-computing h2 {
+  margin: 0;
+  font: inherit;
+}
 .log {
   display: grid;
   grid-template-columns: max-content 1fr;
